@@ -1,0 +1,13 @@
+/* Shared visual identity for the public documentation. */
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #183047; background: #f4f7fa; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.65; }
+header, main, footer { max-width: 880px; margin: auto; padding: 24px; }
+header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+a { color: #075c99; text-underline-offset: 3px; }
+main { background: white; border: 1px solid #dce5ec; border-radius: 12px; padding: clamp(22px, 5vw, 48px); }
+h1 { font-size: clamp(28px, 5vw, 42px); line-height: 1.15; margin: 12px 0 20px; }
+h2 { font-size: 21px; margin-top: 30px; }
+.badge { display: inline-block; border: 1px solid #b68b36; border-radius: 5px; background: #fff3d8; color: #634400; padding: 2px 9px; font-size: 13px; font-weight: 700; }
+footer { color: #526577; font-size: 14px; }
